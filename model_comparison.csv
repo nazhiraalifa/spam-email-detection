@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-Score
+Linear SVM,0.9763,0.9412,0.9863,0.9632
+Logistic Regression,0.9396,0.9155,0.8904,0.9028
+Multinomial Naive Bayes,0.9051,0.9766,0.7158,0.8261
